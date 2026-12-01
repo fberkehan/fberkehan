@@ -24,6 +24,18 @@
 
 <br>
 
+**👋 At a glance**
+
+| | |
+|---|---|
+| **Role** | Product engineer and tech lead: from idea to shipped product, with AI-native workflows (Claude Code, MCP, agents) |
+| **Ships** | Desktop (Electron · TypeScript · React), mobile (Flutter, apps live on Google Play and the App Store), web (Next.js · Node · PHP) |
+| **AI** | Claude and the Anthropic SDK, local speech (whisper.cpp · local TTS), local models (llama.cpp), tool servers over MCP |
+| **Open source** | [orion](https://github.com/fberkehan/orion) · [fuber-ai-v1](https://github.com/fberkehan/fuber-ai-v1) · [debtflow](https://github.com/fberkehan/debtflow) · a fix in [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager/pull/2285) (Rust) |
+| **Contact** | [fuber.ai](https://fuber.ai) |
+
+<br>
+
 **🔢 By the numbers**
 
 <table>
@@ -870,7 +882,7 @@ Only milestones with a date in our own records. All of it is 2026.
 
 - 🦅 **Fuber AI v3** leaves alpha, and then comes the real test: six months on my own desk.
 - 🧠 **FUBERNEURO** moves to Phase 1: offline decoder models on open neural datasets.
-- 📌 **The v1 and v2 source is public** ([orion · v1 branch](https://github.com/fberkehan/orion/tree/v1), [orion · v2 branch](https://github.com/fberkehan/orion/tree/v2)); next, the orion repository gets pinned on this profile.
+- 📌 **The v1 and v2 source is public** ([orion · v1 branch](https://github.com/fberkehan/orion/tree/v1), [orion · v2 branch](https://github.com/fberkehan/orion/tree/v2)); the orion repository is pinned on this profile.
 
 ### 🚪 The door
 
