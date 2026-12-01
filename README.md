@@ -28,9 +28,9 @@
 
 | | |
 |---|---|
-| **Role** | Product engineer and tech lead: from idea to shipped product, with AI-native workflows (Claude Code, MCP, agents) |
+| **Role** | Software engineer and tech lead: full-stack, desktop and mobile, from idea to shipped product |
 | **Ships** | Desktop (Electron · TypeScript · React), mobile (Flutter, apps live on Google Play and the App Store), web (Next.js · Node · PHP) |
-| **AI** | Claude and the Anthropic SDK, local speech (whisper.cpp · local TTS), local models (llama.cpp), tool servers over MCP |
+| **AI** | Model-agnostic: Claude, GPT, DeepSeek and our own models, cloud or local (llama.cpp, whisper.cpp, local TTS); agents and tool servers over MCP |
 | **Open source** | [orion](https://github.com/fberkehan/orion) · [fuber-ai-v1](https://github.com/fberkehan/fuber-ai-v1) · [debtflow](https://github.com/fberkehan/debtflow) · a fix in [Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager/pull/2285) (Rust) |
 | **Contact** | [fuber.ai](https://fuber.ai) |
 
